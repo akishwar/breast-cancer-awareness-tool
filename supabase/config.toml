@@ -1,0 +1,7 @@
+project_id = "fwyocbibdccejbwsccuw"
+
+[functions.analyze-legal-case]
+verify_jwt = false
+
+[functions.extract-pdf-text]
+verify_jwt = false

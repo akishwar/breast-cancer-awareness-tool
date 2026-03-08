@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 6%;
+    --foreground: 45 30% 90%;
+
+    --card: 222 40% 10%;
+    --card-foreground: 45 30% 90%;
+
+    --popover: 222 40% 10%;
+    --popover-foreground: 45 30% 90%;
+
+    --primary: 43 90% 55%;
+    --primary-foreground: 222 47% 6%;
+
+    --secondary: 222 30% 16%;
+    --secondary-foreground: 45 30% 90%;
+
+    --muted: 222 25% 14%;
+    --muted-foreground: 220 15% 55%;
+
+    --accent: 43 70% 45%;
+    --accent-foreground: 222 47% 6%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 222 25% 18%;
+    --input: 222 25% 18%;
+    --ring: 43 90% 55%;
+
+    --radius: 0.625rem;
+
+    --sidebar-background: 222 40% 8%;
+    --sidebar-foreground: 45 30% 90%;
+    --sidebar-primary: 43 90% 55%;
+    --sidebar-primary-foreground: 222 47% 6%;
+    --sidebar-accent: 222 30% 14%;
+    --sidebar-accent-foreground: 45 30% 90%;
+    --sidebar-border: 222 25% 18%;
+    --sidebar-ring: 43 90% 55%;
+
+    --gold: 43 90% 55%;
+    --gold-muted: 43 50% 35%;
+    --navy-deep: 222 47% 4%;
+    --navy-light: 222 30% 20%;
+    --success: 160 60% 45%;
+    --warning: 38 92% 50%;
+
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+/* Gold shimmer */
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.4s ease-out forwards;
+}
+
+.gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    hsl(43 90% 55%) 0%,
+    hsl(43 80% 70%) 40%,
+    hsl(43 90% 55%) 60%,
+    hsl(43 80% 70%) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s linear infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gold-border-glow {
+  border: 1px solid hsl(43 90% 55% / 0.15);
+  box-shadow: 0 0 6px -3px hsl(43 90% 55% / 0.08), inset 0 1px 0 hsl(43 90% 55% / 0.03);
+}
+
+/* Legal watermark */
+.legal-watermark {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.legal-watermark::before {
+  content: '';
+  display: block;
+  width: 55vmin;
+  height: 55vmin;
+  opacity: 0.035;
+  filter: blur(1px);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='none' stroke='hsl(43%2C90%25%2C55%25)' stroke-width='1.2'%3E%3Cline x1='100' y1='30' x2='100' y2='160' /%3E%3Cline x1='40' y1='30' x2='160' y2='30' /%3E%3Cline x1='40' y1='30' x2='30' y2='80' /%3E%3Cline x1='50' y1='30' x2='30' y2='80' /%3E%3Cellipse cx='40' cy='85' rx='22' ry='6' /%3E%3Cline x1='150' y1='30' x2='170' y2='80' /%3E%3Cline x1='160' y1='30' x2='170' y2='80' /%3E%3Cellipse cx='160' cy='85' rx='22' ry='6' /%3E%3Cline x1='70' y1='160' x2='130' y2='160' /%3E%3Crect x='60' y='160' width='80' height='10' rx='2' /%3E%3Cpolygon points='100%2C15 90%2C30 110%2C30' /%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
