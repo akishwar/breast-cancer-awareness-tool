@@ -1,0 +1,121 @@
+﻿Γû▓ Next.js 16.1.7 (Turbopack)
+
+  Creating an optimized production build ...
+node.exe : TypeError: w is 
+not a function
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" "C:\Us
+ers\lakis\AppData\Roaming\ 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (TypeErr  
+  or: w is not a function:   
+ String) [], RemoteExcept    
+ion
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+    [2m[at an (E:\bc\node_mo
+dules\tailwindcss\dist\lib.js
+:27:2347)][0m
+    [2m[at sn (E:\bc\node_mo
+dules\tailwindcss\dist\lib.js
+:27:1178)][0m
+    [2m[at async pn (E:\bc\n
+ode_modules\tailwindcss\dist\
+lib.js:36:184)][0m
+    [2m[at async dn (E:\bc\n
+ode_modules\tailwindcss\dist\
+lib.js:38:631)][0m
+    [2m[at async Xr (E:\bc\n
+ode_modules\@tailwindcss\node
+\dist\index.js:10:3417)][0m
+    [2m[at async N (E:\bc\no
+de_modules\@tailwindcss\postc
+ss\dist\index.js:10:3979)][0
+m
+    [2m[at async 
+Object.Once (E:\bc\node_modul
+es\@tailwindcss\postcss\dist\
+index.js:10:4251)][0m
+    [2mat async 
+LazyResult.runAsync (node_mod
+ules/postcss/lib/lazy-result.
+js:293:11) [E:\bc\.next\build
+\chunks\node_modules_fe693df6
+._.js:6214:21][0m
+    [2mat async transform (t
+urbopack:///[turbopack-node]/
+transforms/postcss.ts:70:34) 
+[E:\bc\.next\build\chunks\[ro
+ot-of-the-server]__51225daf._
+.js:146:36][0m
+    [2mat async run (turbopa
+ck:///[turbopack-node]/ipc/ev
+aluate.ts:92:23) [E:\bc\.next
+\build\chunks\[root-of-the-se
+rver]__974941ed._.js:443:31]
+[0m
+
+> Build error occurred
+Error: Turbopack build 
+failed with 1 errors:
+./app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: 
+E:\bc\app\globals.css:1:1: w 
+is not a function
+    at Input.error (node_modu
+les/postcss/lib/input.js:135:
+16) [E:\bc\.next\build\chunks
+\node_modules_fe693df6._.js:4
+651:22]
+    at Root.error (node_modul
+es/postcss/lib/node.js:146:32
+) [E:\bc\.next\build\chunks\n
+ode_modules_fe693df6._.js:928
+:38]
+    [at Object.Once (E:\bc\no
+de_modules\@tailwindcss\postc
+ss\dist\index.js:10:6913)]
+    at async 
+LazyResult.runAsync (node_mod
+ules/postcss/lib/lazy-result.
+js:293:11) [E:\bc\.next\build
+\chunks\node_modules_fe693df6
+._.js:6214:21]
+    at async transform (turbo
+pack:///[turbopack-node]/tran
+sforms/postcss.ts:70:34) [E:\
+bc\.next\build\chunks\[root-o
+f-the-server]__51225daf._.js:
+146:36]
+    at async run (turbopack:/
+//[turbopack-node]/ipc/evalua
+te.ts:92:23) [E:\bc\.next\bui
+ld\chunks\[root-of-the-server
+]__974941ed._.js:443:31]
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css 
+[Client Component Browser]
+    ./app/layout.tsx [Server 
+Component]
+
+
+    at async transform (turbo
+pack:///[turbopack-node]/tran
+sforms/postcss.ts:70:34) [E:\
+bc\.next\build\chunks\[root-o
+f-the-server]__51225daf._.js:
+146:36])
+    at async run (turbopack:/
+//[turbopack-node]/ipc/evalua
+te.ts:92:23) [E:\bc\.next\bui
+ld\chunks\[root-of-the-server
+]__974941ed._.js:443:31])
