@@ -31,6 +31,7 @@ import type { LegalAnalysis } from "@/lib/types";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { LANGUAGES, type LanguageCode } from "@/lib/languages";
+import { NearbyLawyers } from "./NearbyLawyers";
 
 interface Props {
   data: LegalAnalysis;
@@ -222,6 +223,9 @@ export function AnalysisResults({ data }: Props) {
           </AccordionItem>
         ))}
       </Accordion>
+
+      {/* Nearby Lawyers */}
+      <NearbyLawyers />
 
       {/* Disclaimer */}
       <div className="p-2.5 rounded-lg bg-destructive/5 border border-destructive/20 text-[10px] text-muted-foreground">
